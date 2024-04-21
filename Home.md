@@ -2,6 +2,8 @@ Welcome to the Binary-Brigade wiki!
 
 --- Utilizacao pela 1 vez ---
 Installe o unity versao 2022.3.22f1
+disponivel em: [Unity Hub](https://unity.com/releases/editor/archive)
+
 
 --- 
 1) Clone o repositorio atual 
